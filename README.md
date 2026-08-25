@@ -20,7 +20,7 @@ I built this (prototype) solo through AI-directed development. I designed the sy
 ## Skills
 
 - Python, Git
-- Directing AI coding tools (Claude Code, Windsurf) to build full systems via spec-driven development framework _(read: vibe coding)_
+- Directing AI coding tools (Claude Code, Codex, Windsurf) to build full systems via spec-driven development framework _(read: vibe coding)_
 
 ## Background
 
